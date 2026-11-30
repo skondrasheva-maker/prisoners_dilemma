@@ -1,0 +1,1 @@
+tit_for_tat go_by_majority always_defect
