@@ -12,4 +12,5 @@ add_executable(prisoners_dilemma
     src/TrivialStrategies.cpp
     src/StrategyFactory.cpp
     src/NonTrivialStrategies.cpp
+    src/ArgParser.cpp
 )
