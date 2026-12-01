@@ -1,4 +1,4 @@
-#include "GameMatrix.h";
+#include "GameMatrix.h"
 #include <fstream>
 #include <stdexcept>
 

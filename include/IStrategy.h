@@ -8,7 +8,7 @@ public:
 
 	virtual Choice makeMove() = 0;
 	virtual void updateHistory(Choice myMove, Choice opp1Move, Choice op2Move) = 0;
-	virtual void reset();
+	virtual void reset() {}
 	virtual void configure(const std::string& confDir) {}
 
 };
